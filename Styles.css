@@ -1,0 +1,82 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #0e0c0c;
+    color:white;
+}
+img{
+    display: block;
+    margin: 0 auto;
+    border-radius: 100px;
+    height: 100px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card{
+    background-color: #1c1a1a;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    height:540px;
+}
+.profile-image{
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+h2{
+    margin: 10px 0 5px 0;
+}
+p{
+    margin: 5px 0 15px 0;
+    font-size: 14px;
+    color: #b0b0b0;
+}
+h3{
+    margin: 10px 0 15px 0;
+    font-size: 16px;
+    color: #e2db17;
+}.social-links {
+    display: flex;
+    flex-direction: column; /* stack buttons vertically */
+    align-items: stretch;   /* make them full width */
+}
+.btn {
+    background-color: #333;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    width: 100%;   /* ensure full width inside container */
+    margin: 5px 0;
+    height:40px;
+}
+.btn:hover {
+    background-color: #555;
+}
+
+.attribution {
+    font-size: 11px; 
+    text-align: center; 
+    color: #888;
+    margin-top: 20px;
+}
+.attribution a {
+    color: #888;
+    text-decoration: none;
+}
+.attribution a:hover {
+    text-decoration: underline;
+}
